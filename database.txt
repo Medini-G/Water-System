@@ -1,0 +1,34 @@
+Firebase Setup Instructions for Smart Water Analytics
+
+1. Go to Firebase Console (https://console.firebase.google.com/)
+2. Click "Add project" and name it "Smart Water Analytics" (or your preferred name).
+3. Disable Google Analytics (optional but recommended for a quick hackathon build) and click "Create project".
+
+Authentication Setup:
+4. In the left sidebar, click "Build" -> "Authentication".
+5. Click "Get Started".
+6. Under "Sign-in method", click "Email/Password".
+7. Enable the first toggle ("Email/Password") and click "Save".
+
+Firestore Database Setup:
+8. In the left sidebar, click "Build" -> "Firestore Database".
+9. Click "Create database".
+10. Select a location (e.g., nam5 (us-central)) and click "Next".
+11. Start in **Test mode** (so you can read/write without complex rules at first) and click "Enable".
+12. Once created, you will need the following collections. To manually create these collections, click "Start collection", enter the collection ID, and create a single placeholder document (which you can delete later or keep as a dummy user). 
+    - `users`: Collection ID "users", Document ID "auto-id", Field: "email" (string), "role" (string, e.g., "admin").
+    - `usage_data`: Collection ID "usage_data", Document ID "auto-id", Field: "user_email" (string), "gallons" (number).
+    - `alerts`: Collection ID "alerts", Document ID "auto-id", Field: "message" (string).
+    - `predictions`: Collection ID "predictions", Document ID "auto-id", Field: "predicted_usage" (number).
+    - `achievements`: Collection ID "achievements", Document ID "auto-id", Field: "badge_name" (string).
+
+Get Firebase Config Map (For Frontend):
+13. Go to Project Settings (the gear icon on the top left).
+14. Under "Your apps", click the "Web" `</>` icon.
+15. Register your app (e.g., "Smart Water Web").
+16. Copy the `firebaseConfig` object provided. You will place this in your frontend `.env` file or `firebase.js` config.
+
+Get Service Account Key (For Backend):
+17. In Project Settings, go to the "Service accounts" tab.
+18. Click "Generate new private key".
+19. Save the `.json` file securely. Do NOT commit it to GitHub. You will place this in the `backend/` directory or use its contents as environment variables.

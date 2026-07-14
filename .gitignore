@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+ai_service/node_modules/
+
+# Environment variables (NEVER COMMIT THESE)
+.env
+.env.local
+.env.production
+backend/.env
+frontend/.env
+
+# Build outputs
+dist/
+build/
+frontend/dist/
+backend/dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Package locks (optional - uncomment if you want to exclude)
+# package-lock.json
+# frontend/package-lock.json
+# backend/package-lock.json
+
+# Firebase
+firebase-debug.log
+.firebase/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/

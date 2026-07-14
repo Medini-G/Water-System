@@ -1,0 +1,104 @@
+MAIN FILES TO PUSH TO GITHUB - AquaSense Smart Water Analytics
+================================================================
+
+ROOT LEVEL (smart-water-analytics/)
+-----------------------------------
+✅ .gitignore                          (Git ignore rules)
+✅ README.md                           (Project documentation)
+✅ PITCH_SCRIPT.md                     (Presentation script)
+✅ PPT-SLIDE-CONTENT.md               (Slide content)
+✅ GITHUB-PUSH-GUIDE.md               (This guide)
+✅ AUTO-ALERT-SYSTEM.md               (Auto-alert documentation)
+✅ CUSTOM-ANALYSIS-PREDICTIONS.md     (Predictions documentation)
+✅ EMAIL-SETUP.md                     (Email setup guide)
+✅ SMS-NOTIFICATIONS.md               (SMS documentation)
+✅ USER-ALERTS-FEATURE.md             (User alerts documentation)
+✅ DEMO-MODE.md                       (Demo mode guide)
+✅ REGISTRATION-FEATURE.md            (Registration documentation)
+✅ CSS-FIX.md                         (CSS troubleshooting)
+✅ TROUBLESHOOTING.md                 (General troubleshooting)
+✅ QUICK-START-AUTO-ALERTS.md         (Quick start guide)
+
+BACKEND FILES (backend/)
+------------------------
+✅ backend/package.json               (Dependencies)
+✅ backend/.env.example               (Environment template)
+✅ backend/src/index.js               (Main server)
+✅ backend/src/config/firebaseAdmin.js
+✅ backend/src/routes/notificationRoutes.js
+✅ backend/src/services/autoAlertService.js
+✅ backend/src/services/customAnalysisService.js
+✅ backend/src/services/emailService.js
+
+FRONTEND FILES (frontend/)
+--------------------------
+✅ frontend/package.json              (Dependencies)
+✅ frontend/.env.example              (Environment template)
+✅ frontend/.gitignore                (Frontend ignore rules)
+✅ frontend/index.html                (HTML template)
+✅ frontend/vite.config.js            (Vite configuration)
+✅ frontend/postcss.config.js         (PostCSS configuration)
+✅ frontend/eslint.config.js          (ESLint configuration)
+✅ frontend/src/main.jsx              (Entry point)
+✅ frontend/src/App.jsx               (Main app)
+✅ frontend/src/App.css               (App styles)
+✅ frontend/src/index.css             (Global styles)
+✅ frontend/src/firebase.js           (Firebase config)
+
+FRONTEND COMPONENTS (frontend/src/components/)
+----------------------------------------------
+✅ frontend/src/components/Layout.jsx
+✅ frontend/src/components/PrivateRoute.jsx
+✅ frontend/src/components/ErrorBoundary.jsx
+
+FRONTEND PAGES (frontend/src/pages/)
+------------------------------------
+✅ frontend/src/pages/Dashboard.jsx
+✅ frontend/src/pages/Analytics.jsx
+✅ frontend/src/pages/LeakDetection.jsx
+✅ frontend/src/pages/AdminDashboard.jsx
+✅ frontend/src/pages/Notifications.jsx
+✅ frontend/src/pages/UserAlerts.jsx
+✅ frontend/src/pages/AutoAlertMonitor.jsx
+✅ frontend/src/pages/Settings.jsx
+✅ frontend/src/pages/Login.jsx
+✅ frontend/src/pages/Test.jsx
+
+FRONTEND CONTEXT (frontend/src/context/)
+----------------------------------------
+✅ frontend/src/context/AuthContext.jsx
+
+FRONTEND ASSETS (frontend/public/)
+----------------------------------
+✅ frontend/public/vite.svg
+
+FILES TO EXCLUDE (DO NOT PUSH)
+-------------------------------
+❌ node_modules/                      (All node_modules folders)
+❌ backend/.env                       (Contains secrets)
+❌ frontend/.env                      (Contains secrets)
+❌ dist/                              (Build output)
+❌ *.log                              (Log files)
+❌ .DS_Store                          (Mac OS files)
+
+TOTAL FILES TO PUSH: ~50-60 files
+TOTAL SIZE: ~2-5 MB (without node_modules)
+
+QUICK PUSH COMMANDS:
+-------------------
+cd smart-water-analytics
+git init
+git add .
+git commit -m "Initial commit: AquaSense Smart Water Analytics"
+git remote add origin https://github.com/YOUR_USERNAME/smart-water-analytics.git
+git push -u origin main
+
+IMPORTANT NOTES:
+---------------
+1. Make sure .env files are NOT committed (they contain passwords)
+2. node_modules will be excluded automatically by .gitignore
+3. Team members will run "npm install" to get dependencies
+4. Always use .env.example as template, never commit actual .env
+5. Check "git status" before pushing to verify no sensitive files
+
+For detailed instructions, see: GITHUB-PUSH-GUIDE.md
