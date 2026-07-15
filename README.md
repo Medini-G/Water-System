@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌊 Smart Water Monitoring & Leak Detection System
 
 A modern web application for monitoring water usage, detecting leaks using AI analytics, and notifying users and authorities to reduce water wastage and improve water management.
@@ -205,3 +206,9 @@ Built with modern web technologies for optimal performance and user experience.
 ---
 
 **Smart Water Analytics** - Making water management intelligent and efficient 💧
+=======
+# Water-System
+        Water wastage and poor management lead to uneven distribution and water scarcity in many regions of India, making efficient water monitoring and optimization essential.
+
+        
+>>>>>>> 05d89058c67ade2d1cc9ccc557f8cbff480f7732
